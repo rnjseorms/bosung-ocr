@@ -1,0 +1,37 @@
+# API 키/설정 파일
+ocr_config.json
+gemini_config.json
+.env
+
+# 빌드 결과물
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# 데이터
+*.xlsx
+
+# 테스트/디버그 파일
+*.txt
+*.hwp
+test_*.py
+
+# 테스트 데이터
+테스트 사진/
+
+# 기타
+logo/Antigravity.exe
